@@ -27,12 +27,12 @@
 		"singleQuote": true
 	},
 	"dependencies": {
-		"@angular/common": "^22.3.3",
-		"@angular/compiler": "^22.3.3",
-		"@angular/core": "^22.3.3",
-		"@angular/forms": "^22.3.3",
-		"@angular/platform-browser": "^22.3.3",
-		"@angular/router": "^22.3.3",
+		"@angular/common": "^22.3.4",
+		"@angular/compiler": "^22.3.4",
+		"@angular/core": "^22.3.4",
+		"@angular/forms": "^22.3.4",
+		"@angular/platform-browser": "^22.3.4",
+		"@angular/router": "^22.3.4",
 		"@db-ux/core-components": "^6.7.0",
 		"@db-ux/ngx-core-components": "^6.7.0",
 		"idb": "^8.0.4",
@@ -41,17 +41,17 @@
 	},
 	"devDependencies": {
 		"@angular-eslint/builder": "^22.8.0",
-		"@angular/build": "^22.3.1",
-		"@angular/cli": "^22.3.1",
-		"@angular/compiler-cli": "^22.3.3",
+		"@angular/build": "^22.3.2",
+		"@angular/cli": "^22.3.2",
+		"@angular/compiler-cli": "^22.3.4",
 		"@eslint/js": "^10.0.1",
 		"angular-eslint": "22.8.0",
 		"eslint": "^10.17.0",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.7.0",
+		"lint-staged": "^17.7.1",
 		"prettier": "^3.10.3",
 		"typescript": "~5.8.3",
-		"typescript-eslint": "^8.76.0"
+		"typescript-eslint": "^8.77.0"
 	},
 	"dependenciesMeta": {
 		"@angular/cli@20.1.3": {
